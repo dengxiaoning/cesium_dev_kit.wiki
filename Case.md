@@ -1,4 +1,4 @@
-### 1.3 Use case
+###  Use case
 
 ```javaScript
 // test.vue
